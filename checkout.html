@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Checkout - ProGear Hub</title>
+  <link rel="stylesheet" href="CSS/style.css" />
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>ProGear Hub</h1>
+    <p class="slogan">Shop the best sports gear.</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="sitemap.html">Sitemap</a>
+      <a href="checkout.html">Checkout</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Checkout</h2>
+    <form id="checkout-form">
+      <input type="text" placeholder="First Name" required />
+      <input type="text" placeholder="Last Name" required />
+      <input type="email" placeholder="Email" required />
+      <input type="password" placeholder="Password" required minlength="6" />
+      <input type="password" placeholder="Confirm Password" required />
+      <input type="text" placeholder="Street Address" required />
+      <input type="text" placeholder="Suburb" required />
+      <input type="text" placeholder="Postcode" required pattern="\\d{4}" />
+      <input type="text" placeholder="State" required />
+      <input type="tel" placeholder="Phone Number" required />
+      <select required>
+        <option value="">Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+      <button type="submit" class="btn">Submit</button>
+      <button type="reset" class="btn">Reset</button>
+    </form>
+  </main>
+</body>
+</html>
